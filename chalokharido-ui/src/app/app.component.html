@@ -1,0 +1,16 @@
+<header class="header">
+  <a class="logo" routerLink="/products">ChaloKharido</a>
+
+  <div class="search">
+    <input #searchBox type="search" placeholder="Search products..." />
+    <button (click)="onSearch(searchBox.value)">Search</button>
+  </div>
+
+  <nav class="nav">
+    <a routerLink="/products">Products</a>
+    <a routerLink="/cart">Cart</a>
+    <a routerLink="/my-orders">My Orders</a>
+  </nav>
+</header>
+
+<main><router-outlet /></main>

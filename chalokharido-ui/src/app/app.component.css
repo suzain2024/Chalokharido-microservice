@@ -1,0 +1,7 @@
+.header { display: flex; align-items: center; gap: 24px; padding: 12px 32px; background: #1f3a5f; color: #fff; }
+.logo { font-size: 1.4rem; font-weight: 700; color: #ffc83d; text-decoration: none; }
+.search { flex: 1; display: flex; max-width: 500px; }
+.search input { flex: 1; padding: 8px; border: none; border-radius: 6px 0 0 6px; }
+.search button { padding: 8px 14px; border: none; border-radius: 0 6px 6px 0; background: #ffc83d; cursor: pointer; }
+.nav { display: flex; gap: 18px; margin-left: auto; }
+.nav a { color: #fff; text-decoration: none; }
