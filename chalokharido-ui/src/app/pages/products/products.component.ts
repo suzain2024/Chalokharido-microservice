@@ -24,7 +24,7 @@ export class ProductsComponent {
      if(this.searchText === undefined) {
    this.filteredProducts= this.products;
 } else {
-     this.filteredProducts=this.products.filter(p=>p.includes(this.searchText))
+     this.filteredProducts=this.products.filter(p=>p.toLowerCase().includes(this.searchText.toLowerCase()))
 }
       
    
