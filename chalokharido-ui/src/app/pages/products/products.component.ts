@@ -1,6 +1,6 @@
 import { Component,inject  } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-
+import { CartService } from '../../services/cart.service';
 @Component({
   selector: 'app-products',
   template: ` <p>Results for: {{ searchText }}</p>
@@ -8,12 +8,14 @@ import { ActivatedRoute } from '@angular/router';
   @for(p of filteredProducts;track p)
   {
     <p>{{p}}</p>
+   <button (click)="cartService.addToCart(p)">Add to Cart </button>
   }`
   
   ,
 })
 export class ProductsComponent {
   router=inject(ActivatedRoute);
+  cartService=inject(CartService);
    searchText='';
    products=['clothes','shoes','watch','cosmetics','bags']
    filteredProducts:string[]=[];
