@@ -1,8 +1,8 @@
 <div class="login-box">
   <h2>Login</h2>
-  <form>
-    <input type="email" placeholder="Email" />
-    <input type="password" placeholder="Password" />
+  <form (ngSubmit)="login()" >
+    <input  [(ngModel)]="email" name="email" type="email" placeholder="Email" />
+    <input [(ngModel)]="password" name="password" type="password" placeholder="Password" />
     <button type="submit">Login</button>
   </form>
 </div>

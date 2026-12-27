@@ -1,6 +1,7 @@
 import { Component,inject } from '@angular/core';
 import { Router,RouterLink, RouterOutlet } from '@angular/router';
 import { CartComponent } from './pages/cart/cart.component';
+import { ProductsComponent } from './pages/products/products.component';
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet, RouterLink],
