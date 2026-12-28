@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import {FormsModule} from '@angular/forms'
+import { AuthService } from '../../services/auth.service';
 @Component({
   selector: 'app-login',
   imports: [ FormsModule],
@@ -8,10 +9,16 @@ import {FormsModule} from '@angular/forms'
 })
 export class LoginComponent {
   email='';
+  authService=inject(AuthService);
   password='';
   login()
   {
-    console.log(this.email);
-    console.log(this.password)
+    this.authService.login(this.email,this.password).subscribe(
+      {
+        next:res=>console.log(res),
+       error: error=>console.log(error)
+      }
+    );
+
   }
 }
