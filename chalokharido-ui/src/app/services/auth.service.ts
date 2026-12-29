@@ -11,6 +11,6 @@ export class AuthService {
   }
   login(email:string,password:string)
   {
-    return this.http.post('/api/user/login',{email,password});
+    return this.http.post<{token:string}>('/api/user/login',{email,password});
   }
 }
