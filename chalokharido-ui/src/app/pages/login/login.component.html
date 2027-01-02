@@ -5,4 +5,8 @@
     <input [(ngModel)]="password" name="password" type="password" placeholder="Password" />
     <button type="submit">Login</button>
   </form>
+  @if(errorMessage)
+  {
+    <p class="error">{{errorMessage}}</p>
+  }
 </div>

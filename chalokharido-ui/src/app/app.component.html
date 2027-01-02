@@ -7,7 +7,11 @@
   </div>
 
   <nav class="nav">
-    <a routerLink="/login">Login</a>
+    @if (isLoggedIn()) {
+  <button (click)="logout()">Logout</button>
+} @else {
+  <a routerLink="/login">Login</a>
+}
     <a routerLink="/products">Products</a>
     <a routerLink="/cart">Cart</a>
     <a routerLink="/my-orders">My Orders</a>

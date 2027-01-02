@@ -12,6 +12,7 @@ export class LoginComponent {
   email='';
   authService=inject(AuthService);
   password='';
+  errorMessage='';
   router=inject(Router);
   login()
   {
@@ -22,7 +23,11 @@ export class LoginComponent {
             localStorage.setItem('token',res.token);
              this.router.navigate(['/products']);
           },
-       error: error=>console.log(error)
+       error: error=>
+        {
+          this.errorMessage='Invalid email or password!!'
+          console.log(error)
+        }
       }
     );
 
